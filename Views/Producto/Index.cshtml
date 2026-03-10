@@ -1,0 +1,50 @@
+﻿@model List<Proyecto_de_c_.Models.Producto>
+
+@{
+    ViewData["Title"] = "Productos";
+}
+
+<h2>Lista de Productos</h2>
+
+<a asp-action="Crear" class="btn btn-primary mb-3">
+    Crear Producto
+</a>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Precio</th>
+            <th>Stock</th>
+            <th>SKU</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var p in Model)
+        {
+            <tr>
+                <td>@p.Nombre</td>
+                <td>@p.Precio.ToString("C")</td>
+                <td>@p.Stock</td>
+                <td>@p.CodigoSku</td>
+
+                <td>
+                    <a asp-action="Detalle" asp-route-id="@p.Id" class="btn btn-info btn-sm">
+                        Ver
+                    </a>
+
+                    <a asp-action="Editar" asp-route-id="@p.Id" class="btn btn-warning btn-sm">
+                        Editar
+                    </a>
+
+                    <a asp-action="Eliminar" asp-route-id="@p.Id" class="btn btn-danger btn-sm">
+                        Eliminar
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+
+</table>

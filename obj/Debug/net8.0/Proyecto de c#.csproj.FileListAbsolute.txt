@@ -1,0 +1,33 @@
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\bin\Debug\net8.0\appsettings.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\bin\Debug\net8.0\Proyecto de c#.staticwebassets.runtime.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\bin\Debug\net8.0\Proyecto de c#.staticwebassets.endpoints.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\bin\Debug\net8.0\Proyecto de c#.exe
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\bin\Debug\net8.0\Proyecto de c#.deps.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\bin\Debug\net8.0\Proyecto de c#.runtimeconfig.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\bin\Debug\net8.0\Proyecto de c#.dll
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\bin\Debug\net8.0\Proyecto de c#.pdb
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\obj\Debug\net8.0\Proyecto de c#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\obj\Debug\net8.0\Proyecto de c#.AssemblyInfoInputs.cache
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\obj\Debug\net8.0\Proyecto de c#.AssemblyInfo.cs
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\obj\Debug\net8.0\Proyecto de c#.csproj.CoreCompileInputs.cache
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\obj\Debug\net8.0\Proyecto de c#.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\obj\Debug\net8.0\Proyecto de c#.RazorAssemblyInfo.cache
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\obj\Debug\net8.0\Proyecto de c#.RazorAssemblyInfo.cs
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\obj\Debug\net8.0\scopedcss\bundle\Proyecto de c#.styles.css
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\obj\Debug\net8.0\scopedcss\projectbundle\Proyecto de c#.bundle.scp.css
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\obj\Debug\net8.0\Proyecto de c#.dll
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\obj\Debug\net8.0\refint\Proyecto de c#.dll
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\obj\Debug\net8.0\Proyecto de c#.pdb
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\obj\Debug\net8.0\Proyecto de c#.genruntimeconfig.cache
+C:\Users\karla\OneDrive\Desktop\Programación\c++\Proyecto de c#\obj\Debug\net8.0\ref\Proyecto de c#.dll

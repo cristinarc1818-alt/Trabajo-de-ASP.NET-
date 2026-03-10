@@ -1,0 +1,35 @@
+﻿@model Proyecto_de_c_.Models.Producto
+
+@{
+    ViewData["Title"] = "Confirmar eliminación";
+}
+
+<div class="alert alert-danger">
+    <h4>⚠️ ¿Eliminar este producto?</h4>
+    <p>Esta acción no se puede deshacer.</p>
+</div>
+
+<dl class="row">
+    <dt class="col-sm-3">Nombre</dt>
+    <dd class="col-sm-9"><strong>@Model.Nombre</strong></dd>
+
+    <dt class="col-sm-3">Código SKU</dt>
+    <dd class="col-sm-9">@Model.CodigoSku</dd>
+
+    <dt class="col-sm-3">Precio</dt>
+    <dd class="col-sm-9">@Model.Precio.ToString("C")</dd>
+</dl>
+
+<form asp-action="Eliminar" method="post">
+
+    <input type="hidden" asp-for="Id" />
+
+    <button type="submit" class="btn btn-danger">
+        🗑️ Sí, eliminar
+    </button>
+
+    <a asp-action="Index" class="btn btn-secondary">
+        Cancelar
+    </a>
+
+</form>
